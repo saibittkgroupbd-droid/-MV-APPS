@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "373114274486",
+    "project_id": "mv-apps-5dd87",
+    "storage_bucket": "mv-apps-5dd87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373114274486:android:b1f90a0010d55ce4185c17",
+        "android_client_info": {
+          "package_name": "com.tkgroup.mvapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB67uhPS1PGRMxoLTq8EVri0KaSmu4PCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
